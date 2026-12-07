@@ -107,6 +107,7 @@ h1,h2,h3{font-family:var(--f-h);font-weight:700;margin:0;letter-spacing:0}
   .wrap{width:calc(100% - 2.2rem)}
   .hd__nav{display:none}
   .strip__a{margin-inline-start:0}
-  .seg__b{font-size:.88rem;padding:.45rem .8rem}
+  .seg{display:flex;width:100%;max-width:100%;overflow:visible}
+  .seg__b{flex:1 1 0;min-width:0;font-size:.8rem;padding:.45rem .35rem;line-height:1.35;white-space:normal;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
