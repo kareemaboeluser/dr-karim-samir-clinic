@@ -111,3 +111,6 @@ h1,h2,h3{font-family:var(--f-h);font-weight:700;margin:0;letter-spacing:0}
   .seg__b{flex:1 1 0;min-width:0;font-size:.8rem;padding:.45rem .35rem;line-height:1.35;white-space:normal;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+
+.iband{margin:0 0 clamp(56px,7vw,96px);line-height:0}
+.iband img{width:100%;height:clamp(210px,44vw,400px);object-fit:cover;object-position:50% 50%;display:block}
